@@ -79,6 +79,7 @@
   color: var(--text-white);
   line-height: 1.2;
   margin-bottom: 1.6rem;
+  text-wrap: balance;
 }
 
 .blog__subtitle {
@@ -202,6 +203,10 @@
   height: auto;
   margin: 0 auto;
   border-radius: 12px;
+}
+
+.post figure.figure--medium img {
+  max-width: min(44rem, 100%);
 }
 
 .post figure.figure--small img {
